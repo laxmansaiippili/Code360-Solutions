@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/second-highest-salary/
-- Synced: 2026-12-08T17:02:15.602Z
+- Synced: 2026-12-08T17:03:01.170Z
 
 ## Problem Description
 
