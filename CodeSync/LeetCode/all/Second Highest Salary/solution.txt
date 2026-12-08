@@ -7,8 +7,7 @@
  * Topics: Database
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:00:41.024Z
+ * Synced: 2026-12-08T17:01:26.425Z
  */
 
 # Write your MySQL query statement below
-select p.firstName,p.lastName,a.city,a.state from Address a right join Person p on a.personId=p.personId
