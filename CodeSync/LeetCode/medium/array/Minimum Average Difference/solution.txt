@@ -7,7 +7,7 @@
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:25:56.141Z
+ * Synced: 2026-12-08T17:26:45.534Z
  */
 
 class Solution(object):
@@ -21,4 +21,4 @@ class Solution(object):
         for i in range(n):
             ps=ps+nums[i];
             ss=ss-nums[i];
-            minavg=min(minavg,abs(ps/(i+1)-ss/))
+            minavg=min(minavg,abs(ps/(i+1)-ss/(n-i-1)))
