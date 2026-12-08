@@ -7,7 +7,7 @@
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:23:29.297Z
+ * Synced: 2026-12-08T17:24:20.727Z
  */
 
 class Solution(object):
@@ -20,4 +20,4 @@ class Solution(object):
         n=len(nums),minavg=999999999999999999999999999;
         for i in range(n):
             ps=ps+nums[i];
-            ss=ss-nu
+            ss=ss-nums[i];
