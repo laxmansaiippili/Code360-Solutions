@@ -59,5 +59,6 @@
     "StriverA2Z",
     "AlgoMaster300"
   ],
-  "leetcode:combine-two-tables": []
+  "leetcode:combine-two-tables": [],
+  "leetcode:second-highest-salary": []
 }
