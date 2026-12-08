@@ -1,6 +1,6 @@
 {
-  "submissionTimestamp": "2026-12-08T16:52:35.264Z",
-  "runtime": "N/A",
+  "submissionTimestamp": "2026-12-08T16:54:09.418Z",
+  "runtime": "99 ms",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
@@ -10,5 +10,5 @@
   "language": "Database",
   "problemTitle": "Combine Two Tables",
   "problemUrl": "https://leetcode.com/problems/combine-two-tables/",
-  "submissionId": "davtvj"
+  "submissionId": "inx28m"
 }
