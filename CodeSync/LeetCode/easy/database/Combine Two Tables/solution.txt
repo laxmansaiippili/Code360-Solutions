@@ -1,0 +1,13 @@
+/*
+ * Platform: LeetCode
+ * Problem: Combine Two Tables
+ * URL: https://leetcode.com/problems/combine-two-tables/
+ * Language: Database
+ * Difficulty: Easy
+ * Topics: Database
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-08T16:50:17.279Z
+ */
+
+# Write your MySQL query statement below
