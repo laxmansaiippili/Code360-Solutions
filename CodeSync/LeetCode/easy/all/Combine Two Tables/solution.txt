@@ -7,8 +7,16 @@
  * Topics: Database
  * Runtime: 99 ms
  * Memory: N/A
- * Synced: 2026-12-08T16:54:09.418Z
+ * Synced: 2026-12-08T16:54:59.187Z
  */
 
-# Write your MySQL query statement below
-select p.firstName,p.lastName,a.city,a.state from Address a right join Person p on a.personId=p.personId
+{"headers":{"Person":["personId","lastName","firstName"],"Address":["addressId","personId","city","state"]},"rows":{"Person":[[1,"Wang","Allen"],[2,"Alice","Bob"]],"Address":[[1,2,"New York City","New York"],[2,3,"Leetcode","California"]]}}
+| firstName | lastName | city          | state    |
+| --------- | -------- | ------------- | -------- |
+| Allen     | Wang     | null          | null     |
+| Bob       | Alice    | New York City | New York |
+| firstName | lastName | city          | state    |
+| --------- | -------- | ------------- | -------- |
+| Allen     | Wang     | null          | null     |
+| Bob       | Alice    | New York City | New York |
+[object Object]
