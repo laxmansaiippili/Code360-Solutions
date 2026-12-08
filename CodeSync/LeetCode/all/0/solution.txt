@@ -1,16 +1,18 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/find-subtree-sizes-after-changes/description/?envType=daily-question&envId=2026-11-21
+ * URL: https://leetcode.com/problems/minimum-average-difference/
  * Language: Daily Question
  * Difficulty: Medium
- * Topics: Array, Hash Table, String, Tree, Depth-First Search
+ * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-22T05:27:09.222Z
+ * Synced: 2026-12-08T17:14:14.674Z
  */
 
-[-1,0,0,1,1,1]
-"abaabc"
-[-1,0,4,0,1]
-"abbba"
+class Solution(object):
+    def minimumAverageDifference(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
