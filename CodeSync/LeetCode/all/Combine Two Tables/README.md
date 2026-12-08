@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/combine-two-tables/
-- Synced: 2026-12-08T16:51:02.539Z
+- Synced: 2026-12-08T16:51:49.200Z
 
 ## Problem Description
 
