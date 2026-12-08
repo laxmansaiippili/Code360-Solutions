@@ -4,10 +4,10 @@
 - Language: Database
 - Difficulty: Medium
 - Topics: Database
-- Runtime: N/A
+- Runtime: 121 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/second-highest-salary/
-- Synced: 2026-12-08T17:03:01.170Z
+- Synced: 2026-12-08T17:07:41.921Z
 
 ## Problem Description
 
