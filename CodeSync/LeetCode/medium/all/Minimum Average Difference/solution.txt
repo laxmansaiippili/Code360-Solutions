@@ -7,7 +7,7 @@
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:16:34.408Z
+ * Synced: 2026-12-08T17:17:19.951Z
  */
 
 class Solution(object):
