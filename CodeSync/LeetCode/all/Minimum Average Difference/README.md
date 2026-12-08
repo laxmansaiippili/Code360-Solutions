@@ -4,10 +4,10 @@
 - Language: Daily Question
 - Difficulty: Medium
 - Topics: Array, Prefix Sum
-- Runtime: N/A
+- Runtime: 0 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/minimum-average-difference/
-- Synced: 2026-12-08T17:26:45.534Z
+- Synced: 2026-12-08T17:38:00.545Z
 
 ## Problem Description
 
