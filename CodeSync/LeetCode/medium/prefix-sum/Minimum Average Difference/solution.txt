@@ -7,7 +7,7 @@
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:22:43.606Z
+ * Synced: 2026-12-08T17:23:29.297Z
  */
 
 class Solution(object):
@@ -17,5 +17,7 @@ class Solution(object):
         :rtype: int
         """
         ps=0;ss=sum(nums);
-        n=nums.length,minavg=999999999999999999999999999;
-        for i in range(n)
+        n=len(nums),minavg=999999999999999999999999999;
+        for i in range(n):
+            ps=ps+nums[i];
+            ss=ss-nu
