@@ -1,7 +1,7 @@
 {
-  "submissionTimestamp": "2026-12-08T17:39:33.590Z",
+  "submissionTimestamp": "2026-12-08T17:40:18.976Z",
   "runtime": "0 ms",
-  "memoryUsage": "N/A",
+  "memoryUsage": "20.07 MB",
   "difficulty": "Medium",
   "tags": [
     "Array",
@@ -11,5 +11,5 @@
   "language": "Daily Question",
   "problemTitle": "Minimum Average Difference",
   "problemUrl": "https://leetcode.com/problems/minimum-average-difference/",
-  "submissionId": "eh6ghp"
+  "submissionId": "gesoru"
 }
