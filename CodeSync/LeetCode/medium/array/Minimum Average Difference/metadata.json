@@ -1,0 +1,15 @@
+{
+  "submissionTimestamp": "2026-12-08T17:15:03.460Z",
+  "runtime": "N/A",
+  "memoryUsage": "N/A",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "platform": "LeetCode",
+  "language": "Daily Question",
+  "problemTitle": "Minimum Average Difference",
+  "problemUrl": "https://leetcode.com/problems/minimum-average-difference/",
+  "submissionId": "bcymsh"
+}
