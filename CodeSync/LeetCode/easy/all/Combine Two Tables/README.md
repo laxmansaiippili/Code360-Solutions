@@ -4,10 +4,10 @@
 - Language: Database
 - Difficulty: Easy
 - Topics: Database
-- Runtime: N/A
+- Runtime: 99 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/combine-two-tables/
-- Synced: 2026-12-08T16:52:35.264Z
+- Synced: 2026-12-08T16:54:09.418Z
 
 ## Problem Description
 
