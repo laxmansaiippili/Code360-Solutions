@@ -6,27 +6,15 @@
  * Difficulty: Medium
  * Topics: Array, Prefix Sum
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-08T17:39:33.590Z
+ * Memory: 20.07 MB
+ * Synced: 2026-12-08T17:40:18.976Z
  */
 
-ans = 0
-
-        for i in range(n):
-            ps += nums[i]
-            ss -= nums[i]
-
-            left = ps // (i + 1)
-
-            if i == n - 1:
-                right = 0
-            else:
-                right = ss // (n - i - 1)
-
-            diff = abs(left - right)
-
-            if diff < minavg:
-                minavg = diff
-                ans = i
-
-        return ans
+[2,5,3,9,5,3]
+[0]
+3
+0
+3
+0
+[2,5,3,9,5,3]
+[0]
