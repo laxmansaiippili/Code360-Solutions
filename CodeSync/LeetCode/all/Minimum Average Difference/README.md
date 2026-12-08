@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/minimum-average-difference/
-- Synced: 2026-12-08T17:38:00.545Z
+- Synced: 2026-12-08T17:38:48.361Z
 
 ## Problem Description
 
