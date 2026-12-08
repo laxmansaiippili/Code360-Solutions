@@ -7,7 +7,7 @@
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:19:36.184Z
+ * Synced: 2026-12-08T17:20:21.515Z
  */
 
 class Solution(object):
@@ -16,3 +16,4 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        ps=0;ss=0;
