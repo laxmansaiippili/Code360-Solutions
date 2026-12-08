@@ -5,20 +5,28 @@
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: Array, Prefix Sum
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-08T17:26:45.534Z
+ * Synced: 2026-12-08T17:38:00.545Z
  */
 
-class Solution(object):
-    def minimumAverageDifference(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
-        ps=0;ss=sum(nums);
-        n=len(nums),minavg=999999999999999999999999999;
+ans = 0
+
         for i in range(n):
-            ps=ps+nums[i];
-            ss=ss-nums[i];
-            minavg=min(minavg,abs(ps/(i+1)-ss/(n-i-1)))
+            ps += nums[i]
+            ss -= nums[i]
+
+            left = ps // (i + 1)
+
+            if i == n - 1:
+                right = 0
+            else:
+                right = ss // (n - i - 1)
+
+            diff = abs(left - right)
+
+            if diff < minavg:
+                minavg = diff
+                ans = i
+
+        return ans
