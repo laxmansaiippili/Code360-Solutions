@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: Minimum Average Difference
+ * URL: https://leetcode.com/problems/minimum-average-difference/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: Array, Prefix Sum
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-08T17:15:03.460Z
+ */
+
+class Solution(object):
+    def minimumAverageDifference(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
