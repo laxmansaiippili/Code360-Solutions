@@ -1,6 +1,6 @@
 {
-  "submissionTimestamp": "2026-12-08T17:03:01.170Z",
-  "runtime": "N/A",
+  "submissionTimestamp": "2026-12-08T17:07:41.921Z",
+  "runtime": "121 ms",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
@@ -10,5 +10,5 @@
   "language": "Database",
   "problemTitle": "Second Highest Salary",
   "problemUrl": "https://leetcode.com/problems/second-highest-salary/",
-  "submissionId": "r6n7gz"
+  "submissionId": "cz5g2n"
 }
