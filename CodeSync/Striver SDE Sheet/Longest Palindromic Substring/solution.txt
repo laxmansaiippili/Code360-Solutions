@@ -1,0 +1,26 @@
+/*
+ * Platform: LeetCode
+ * Problem: Longest Palindromic Substring
+ * URL: https://leetcode.com/problems/assign-cookies/
+ * Language: Two Pointers
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T00:55:08.398Z
+ */
+
+class Solution(object):
+    def longestPalindrome(self, s):
+        """
+        :type s: str
+        :rtype: str
+        """
+        i=0;
+        j=i+1;
+        a,b=0,0;
+        n=len(s);
+        while(i<n):
+            j=i+1;
+            while(j<n):
+                if(s[i]==s[j]):
