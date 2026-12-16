@@ -63,5 +63,6 @@
   "leetcode:second-highest-salary": [],
   "leetcode:minimum-average-difference": [],
   "leetcode:assign-cookies": [],
-  "leetcode:print-in-order": []
+  "leetcode:print-in-order": [],
+  "leetcode:fizz-buzz": []
 }
