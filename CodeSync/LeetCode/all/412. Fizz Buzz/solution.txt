@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 412. Fizz Buzz
+ * URL: https://leetcode.com/problems/fizz-buzz/
+ * Language: Simulation
+ * Difficulty: Easy
+ * Topics: Math, String, Simulation
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T00:58:19.964Z
+ */
+
+class Solution(object):
+    def fizzBuzz(self, n):
+        """
+        :type n: int
+        :rtype: List[str]
+        """
