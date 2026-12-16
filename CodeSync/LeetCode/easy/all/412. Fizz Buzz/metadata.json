@@ -1,0 +1,16 @@
+{
+  "submissionTimestamp": "2026-12-16T00:58:19.964Z",
+  "runtime": "N/A",
+  "memoryUsage": "N/A",
+  "difficulty": "Easy",
+  "tags": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "platform": "LeetCode",
+  "language": "Simulation",
+  "problemTitle": "412. Fizz Buzz",
+  "problemUrl": "https://leetcode.com/problems/fizz-buzz/",
+  "submissionId": "l3pw9g"
+}
