@@ -1,0 +1,18 @@
+{
+  "submissionTimestamp": "2026-12-16T00:56:36.126Z",
+  "runtime": "N/A",
+  "memoryUsage": "N/A",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Two Pointers",
+    "Greedy",
+    "Sorting",
+    "Quicksort"
+  ],
+  "platform": "LeetCode",
+  "language": "Two Pointers",
+  "problemTitle": "455. Assign Cookies",
+  "problemUrl": "https://leetcode.com/problems/assign-cookies/",
+  "submissionId": "vl18l8"
+}
