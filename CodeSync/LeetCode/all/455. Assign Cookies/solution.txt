@@ -1,0 +1,19 @@
+/*
+ * Platform: LeetCode
+ * Problem: 455. Assign Cookies
+ * URL: https://leetcode.com/problems/assign-cookies/
+ * Language: Two Pointers
+ * Difficulty: Easy
+ * Topics: Array, Two Pointers, Greedy, Sorting, Quicksort
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T00:56:36.126Z
+ */
+
+class Solution(object):
+    def findContentChildren(self, g, s):
+        """
+        :type g: List[int]
+        :type s: List[int]
+        :rtype: int
+        """
